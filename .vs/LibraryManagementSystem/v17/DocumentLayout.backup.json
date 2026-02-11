@@ -1,0 +1,316 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\items\\libraryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\items\\libraryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\enums\\itemcondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\enums\\itemcondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\loans\\overdueloaninfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\loans\\overdueloaninfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\loans\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\loans\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\members\\premiummember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\members\\premiummember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\members\\regularmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\members\\regularmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\members\\librarymember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\members\\librarymember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\items\\audiobook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\items\\audiobook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\items\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\items\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\items\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\items\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\interfaces\\iborrowable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\interfaces\\iborrowable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\exceptions\\maximumitemsreachedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\exceptions\\maximumitemsreachedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\enums\\itemstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\enums\\itemstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\exceptions\\cannotborrowexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\exceptions\\cannotborrowexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\sohan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\librarymanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0AC0294C-592B-4416-9016-194F93C8E79F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\librarymanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LibraryItem.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Items\\LibraryItem.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Items\\LibraryItem.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Items\\LibraryItem.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Items\\LibraryItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:19:43.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Items\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Items\\Book.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Items\\Book.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Items\\Book.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAIBAwBgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:19:55.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Magazine.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Items\\Magazine.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Items\\Magazine.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Items\\Magazine.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Items\\Magazine.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA4wBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:20:06.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Loans\\Loan.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Loans\\Loan.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Loans\\Loan.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Loans\\Loan.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAiwDMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:21:22.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OverdueLoanInfo.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Loans\\OverdueLoanInfo.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Loans\\OverdueLoanInfo.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Loans\\OverdueLoanInfo.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Loans\\OverdueLoanInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:21:31.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LibraryMember.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Members\\LibraryMember.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Members\\LibraryMember.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Members\\LibraryMember.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Members\\LibraryMember.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAACYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:20:41.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PremiumMember.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Members\\PremiumMember.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Members\\PremiumMember.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Members\\PremiumMember.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Members\\PremiumMember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:20:59.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegularMember.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Members\\RegularMember.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Members\\RegularMember.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Members\\RegularMember.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Members\\RegularMember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:20:50.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Library.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Library.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Library.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Library.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Library.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAuwEUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:21:43.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Program.cs*",
+              "RelativeToolTip": "LibraryManagementSystem\\Program.cs*",
+              "ViewState": "AgIAACIAAAAAAAAAAAAywDQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:14:58.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IBorrowable.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Interfaces\\IBorrowable.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Interfaces\\IBorrowable.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Interfaces\\IBorrowable.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Interfaces\\IBorrowable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:18:28.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ItemCondition.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Enums\\ItemCondition.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Enums\\ItemCondition.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Enums\\ItemCondition.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Enums\\ItemCondition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T09:27:39.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Audiobook.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Items\\Audiobook.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Items\\Audiobook.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Items\\Audiobook.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Items\\Audiobook.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:20:17.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MaximumItemsReachedException.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Exceptions\\MaximumItemsReachedException.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Exceptions\\MaximumItemsReachedException.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Exceptions\\MaximumItemsReachedException.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Exceptions\\MaximumItemsReachedException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:19:13.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ItemStatus.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Enums\\ItemStatus.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Enums\\ItemStatus.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Enums\\ItemStatus.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Enums\\ItemStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:17:55.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CannotBorrowException.cs",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Exceptions\\CannotBorrowException.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Exceptions\\CannotBorrowException.cs",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Exceptions\\CannotBorrowException.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Exceptions\\CannotBorrowException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:18:58.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LibraryManagementSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\LibraryManagementSystem.csproj",
+              "ToolTip": "C:\\Users\\sohan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
+              "RelativeToolTip": "LibraryManagementSystem\\LibraryManagementSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-07T14:18:37.892Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
